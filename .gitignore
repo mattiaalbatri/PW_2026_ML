@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+
+# Claude Code working dir
+.claude/
+
+# Dati (RESEARCH: mai in repo)
+data/
+
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/staging/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
